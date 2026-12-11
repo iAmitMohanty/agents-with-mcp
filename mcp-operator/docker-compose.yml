@@ -1,0 +1,14 @@
+services:
+  mcp-operator:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      CURSOR_API_KEY: ${CURSOR_API_KEY:-}
+    volumes:
+      - ledger-data:/app/mcp/data
+      - agent-state:/app/.agent-serve
+
+volumes:
+  ledger-data:
+  agent-state:

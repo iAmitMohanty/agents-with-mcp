@@ -1,0 +1,8 @@
+node_modules
+.agent-serve
+mcp/data
+.git
+.env
+*.md
+test
+evals

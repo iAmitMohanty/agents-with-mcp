@@ -1,0 +1,23 @@
+{
+  "orders": {
+    "ord_ready": {
+      "id": "ord_ready",
+      "sku": "WIDGET",
+      "quantity": 2,
+      "status": "ready"
+    },
+    "ord_held": {
+      "id": "ord_held",
+      "sku": "GADGET",
+      "quantity": 1,
+      "status": "held",
+      "holdReason": "payment review"
+    },
+    "ord_shipped": {
+      "id": "ord_shipped",
+      "sku": "CABLE",
+      "quantity": 4,
+      "status": "shipped"
+    }
+  }
+}
